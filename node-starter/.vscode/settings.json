@@ -1,0 +1,27 @@
+{
+	"cSpell.words": [
+		"actioned",
+		"appasset",
+		"APPCHANNEL",
+		"bootstrapper",
+		"closedown",
+		"companyname",
+		"Contoso",
+		"csstype",
+		"favicons",
+		"finos",
+		"interopbroker",
+		"libor",
+		"maximizable",
+		"minimizable",
+		"Northwind",
+		"openfin",
+		"qlaunch",
+		"templating",
+		"USERCHANNEL"
+	],
+	"cSpell.ignorePaths": ["**/.eslintrc.js", "**/settings.json", "**/package.json"],
+	"files.eol": "\n",
+	"json.schemas": [],
+	"eslint.execArgv": ["--max-old-space-size=5120"]
+}
